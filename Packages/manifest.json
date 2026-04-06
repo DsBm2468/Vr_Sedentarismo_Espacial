@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "com.google.xr.cardboard": "file:D:/UNIVERSIDAD/SEPTIMO SEMESTRE/Realidad Mixta (RV . RA)/UnityVRExamenParcial/cardboard-xr-plugin-1.19.0",
+    "com.google.xr.cardboard": "file:C:/Users/csalag2/Downloads/UnityVRExamenParcial/cardboard-xr-plugin-1.19.0",
     "com.unity.2d.sprite": "1.0.0",
     "com.unity.ai.navigation": "2.0.10",
     "com.unity.collab-proxy": "2.11.3",
